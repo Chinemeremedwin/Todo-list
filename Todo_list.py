@@ -23,7 +23,7 @@ def get_todos():
 @app.get("/todos/{id}")
 def get_todo(id:int):
     if id < 0 or id >= len(todos):
-     raise   HTTPException(status_code=404, detail= ("Todo not found"))
+     raise  HTTPException(status_code=404, detail= ("Todo not found"))
     return todos[id]
 
 #3. POST - Create a new todo
